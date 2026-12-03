@@ -309,58 +309,58 @@ Sensitive information, including credentials, tenant identifiers, administrator 
 
 ### Phase 1 – Identity Creation and MFA Registration
 
-- [01 – Test User Creation](screenshots/01-Test-User-Creation.png)
-- [02 – Microsoft Authenticator Registration](screenshots/02-Microsoft-Authenticator-Registration.png)
-- [03 – Authentication Methods Verification](screenshots/03-Authentication-Methods-Verification.png)
+- [01 – Test User Creation](Leave completely blank01-Test-User-Creation.png)
+- [02 – Microsoft Authenticator Registration](Leave completely blank02-Microsoft-Authenticator-Registration.png)
+- [03 – Authentication Methods Verification](Leave completely blank03-Authentication-Methods-Verification.png)
 
 ### Phase 2 – Interrupted Sign-In Investigation
 
-- [04 – Interrupted Sign In Analysis](screenshots/04-Interrupted-Sign-In-Analysis.png)
-- [05 – Authentication Details Analysis](screenshots/05-Authentication-Details-Analysis.png)
+- [04 – Interrupted Sign In Analysis](Leave completely blank04-Interrupted-Sign-In-Analysis.png)
+- [05 – Authentication Details Analysis](Leave completely blank05-Authentication-Details-Analysis.png)
 
 ### Phase 3 – Successful Authentication Investigation
 
-- [06 – Successful Sign In](screenshots/06-Successful-Sign-In.png)
-- [07 – Security Defaults Verification](screenshots/07-Security-Defaults-Verification.png)
-- [08 – Successful Authentication Details](screenshots/08-Successful-Authentication-Details.png)
+- [06 – Successful Sign In](Leave completely blank06-Successful-Sign-In.png)
+- [07 – Security Defaults Verification](Leave completely blank07-Security-Defaults-Verification.png)
+- [08 – Successful Authentication Details](Leave completely blank08-Successful-Authentication-Details.png)
 
 ### Phase 4 – Failed Authentication Investigation
 
-- [09 – Failed Sign In Attempt](screenshots/09-Failed-Sign-In-Attempt.png)
-- [10 – Failed Sign In Logs](screenshots/10-Failed-Sign-In-Logs.png)
-- [11 – Failed Sign In Basic Info](screenshots/11-Failed-Sign-In-Basic-Info.png)
-- [12 – Failed Authentication Details](screenshots/12-Failed-Authentication-Details.png)
+- [09 – Failed Sign In Attempt](Leave completely blank09-Failed-Sign-In-Attempt.png)
+- [10 – Failed Sign In Logs](Leave completely blank10-Failed-Sign-In-Logs.png)
+- [11 – Failed Sign In Basic Info](Leave completely blank11-Failed-Sign-In-Basic-Info.png)
+- [12 – Failed Authentication Details](Leave completely blank12-Failed-Authentication-Details.png)
 
 ### Phase 5 – IP Address and Device Investigation
 
-- [13 – Failed Sign In Location](screenshots/13-Failed-Sign-In-Location.png)
-- [14 – Failed Sign In Device Information](screenshots/14-Failed-Sign-In-Device-Information.png)
+- [13 – Failed Sign In Location](Leave completely blank13-Failed-Sign-In-Location.png)
+- [14 – Failed Sign In Device Information](Leave completely blank14-Failed-Sign-In-Device-Information.png)
 
 ### Phase 6 – Identity Incident Containment
 
-- [15 – Account Disabled Containment](screenshots/15-Account-Disabled-Containment.png)
-- [16 – Revoke Sessions Confirmation](screenshots/16-Revoke-Sessions-Confirmation.png)
-- [17 – Disabled Account Sign In Blocked](screenshots/17-Disabled-Account-Sign-In-Blocked.png)
-- [18 – Disabled Account Sign In Log](screenshots/18-Disabled-Account-Sign-In-Log.png)
+- [15 – Account Disabled Containment](Leave completely blank15-Account-Disabled-Containment.png)
+- [16 – Revoke Sessions Confirmation](Leave completely blank16-Revoke-Sessions-Confirmation.png)
+- [17 – Disabled Account Sign In Blocked](Leave completely blank17-Disabled-Account-Sign-In-Blocked.png)
+- [18 – Disabled Account Sign In Log](Leave completely blank18-Disabled-Account-Sign-In-Log.png)
 
 ### Phase 7 – Credential Remediation
 
-- [19 – Password Reset Blocked](screenshots/19-Password-Reset-Blocked.png)
-- [20 – Password Reset Success](screenshots/20-Password-Reset-Success.png)
+- [19 – Password Reset Blocked](Leave completely blank19-Password-Reset-Blocked.png)
+- [20 – Password Reset Success](Leave completely blank20-Password-Reset-Success.png)
 
 ### Phase 8 – Account Recovery and Validation
 
-- [21 – Successful Account Recovery](screenshots/21-Successful-Account-Recovery.png)
-- [22 – Recovery Sign In Verification](screenshots/22-Recovery-Sign-In-Verification.png)
+- [21 – Successful Account Recovery](Leave completely blank21-Successful-Account-Recovery.png)
+- [22 – Recovery Sign In Verification](Leave completely blank22-Recovery-Sign-In-Verification.png)
 
 ### Phase 9 – Administrative Audit Log Investigation
 
-- [23 – Administrative Audit Log Overview](screenshots/23-Administrative-Audit-Log-Overview.png)
-- [24 – Audit Account Disablement](screenshots/24-Audit-Account-Disablement.png)
-- [25 – Audit Account Disablement Activity](screenshots/25-Audit-Account-Disablement-Activity.png)
-- [26 – Audit Session Revocation](screenshots/26-Audit-Session-Revocation.png)
-- [27 – Audit Account Reenablement](screenshots/27-Audit-Account-Reenablement.png)
-- [28 – Audit Password Reset Success](screenshots/28-Audit-Password-Reset-Success.png)
+- [23 – Administrative Audit Log Overview](Leave completely blank23-Administrative-Audit-Log-Overview.png)
+- [24 – Audit Account Disablement](Leave completely blank24-Audit-Account-Disablement.png)
+- [25 – Audit Account Disablement Activity](Leave completely blank25-Audit-Account-Disablement-Activity.png)
+- [26 – Audit Session Revocation](Leave completely blank26-Audit-Session-Revocation.png)
+- [27 – Audit Account Reenablement](Leave completely blank27-Audit-Account-Reenablement.png)
+- [28 – Audit Password Reset Success](Leave completely blank28-Audit-Password-Reset-Success.png)
 
 ## Related IAM Projects
 
